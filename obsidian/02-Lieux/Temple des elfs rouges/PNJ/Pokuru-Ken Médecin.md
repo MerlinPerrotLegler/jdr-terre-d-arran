@@ -40,6 +40,6 @@ Maintenir le temple vivant : corps, ventres et esprits. Il pratique la magie de 
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- Moine combattant : [[Gempa-Sho]]
+- Moine combattant : [[Gempa-Sho Moine]]
 
 ---

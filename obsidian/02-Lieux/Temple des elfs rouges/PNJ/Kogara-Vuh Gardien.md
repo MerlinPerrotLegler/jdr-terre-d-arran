@@ -35,6 +35,6 @@ Maintenir l'équilibre symbolique du feu — comme le soleil et la lune dans la 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
 - Montagne : [[LaMontage]]
-- Magicien du feu : [[Hokara-Zin]]
+- Magicien du feu : [[Hokara-Zin Magicien]]
 
 ---

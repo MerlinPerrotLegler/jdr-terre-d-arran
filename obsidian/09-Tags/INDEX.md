@@ -144,7 +144,7 @@ Notes : [[00-Sources/INDEX]], [[01-Regles/INDEX]], [[01-Regles/Mecanique/INDEX]]
 
 Tag Obsidian : #kugo
 Occurrences : 9
-Notes : [[02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos]], [[02-Lieux/Temple des elfs rouges/PNJ/Gempa-Sho]], [[02-Lieux/Temple des elfs rouges/PNJ/Hokara-Zin]], [[02-Lieux/Temple des elfs rouges/PNJ/Kogara-Vuh]], [[02-Lieux/Temple des elfs rouges/PNJ/Kogra-Mara]], [[02-Lieux/Temple des elfs rouges/PNJ/Pokuru-Ken]], [[02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru]], [[02-Lieux/Temple des elfs rouges/PNJ/Tukara-Vei]], [[02-Lieux/Temple des elfs rouges/PNJ/Urgana-Tho]]
+Notes : [[02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos]], [[Gempa-Sho Moine]], [[Hokara-Zin Magicien]], [[Kogara-Vuh Gardien]], [[Kogra-Mara Commandante]], [[Pokuru-Ken Médecin]], [[Raku-Toru Cavalier]], [[Tukara-Vei Danseuse]], [[Urgana-Tho Combattante]]
 
 ## lieu
 
@@ -210,7 +210,7 @@ Notes : [[03-Factions/Kugos]]
 
 Tag Obsidian : #pnj
 Occurrences : 36
-Notes : [[02-Lieux/La poursuite dans vers le templs/Ogre-Archer]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Double-Epee-Berserker]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Double-Epee]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Epee-Bouclier]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Hache-Bouclier-Commandant]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Masse-Deux-Mains]], [[02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos]], [[02-Lieux/Temple des elfs rouges/PNJ/Gempa-Sho]], [[02-Lieux/Temple des elfs rouges/PNJ/Hokara-Zin]], [[02-Lieux/Temple des elfs rouges/PNJ/Kogara-Vuh]], [[02-Lieux/Temple des elfs rouges/PNJ/Kogra-Mara]], [[02-Lieux/Temple des elfs rouges/PNJ/Pokuru-Ken]], [[02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru]], [[02-Lieux/Temple des elfs rouges/PNJ/Tukara-Vei]], [[02-Lieux/Temple des elfs rouges/PNJ/Urgana-Tho]], [[04-PNJ/Archetypes/Brute]], [[04-PNJ/Archetypes/Champion]], [[04-PNJ/Archetypes/Combattants]], [[04-PNJ/Archetypes/Conquerant]], [[04-PNJ/Borh-Naha]], [[04-PNJ/BrachktTeteDragon]], [[04-PNJ/Brokson]], [[04-PNJ/ErikTabor]], [[04-PNJ/Fedayn]], [[04-PNJ/GalKahnridge]], [[04-PNJ/Goddrik]], [[04-PNJ/Haarnaal]], [[04-PNJ/Kog]], [[04-PNJ/Leayn]], [[04-PNJ/MageAldoran]], [[04-PNJ/Rinn]], [[04-PNJ/RoiGerald]], [[04-PNJ/RonanGuyobin]], [[04-PNJ/Sennrakol]], [[04-PNJ/Tei-nooh]], [[04-PNJ/Urghain]]
+Notes : [[02-Lieux/La poursuite dans vers le templs/Ogre-Archer]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Double-Epee-Berserker]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Double-Epee]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Epee-Bouclier]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Hache-Bouclier-Commandant]], [[02-Lieux/La poursuite dans vers le templs/Ogre-Masse-Deux-Mains]], [[02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos]], [[Gempa-Sho Moine]], [[Hokara-Zin Magicien]], [[Kogara-Vuh Gardien]], [[Kogra-Mara Commandante]], [[Pokuru-Ken Médecin]], [[Raku-Toru Cavalier]], [[Tukara-Vei Danseuse]], [[Urgana-Tho Combattante]], [[04-PNJ/Archetypes/Brute]], [[04-PNJ/Archetypes/Champion]], [[04-PNJ/Archetypes/Combattants]], [[04-PNJ/Archetypes/Conquerant]], [[04-PNJ/Borh-Naha]], [[04-PNJ/BrachktTeteDragon]], [[04-PNJ/Brokson]], [[04-PNJ/ErikTabor]], [[04-PNJ/Fedayn]], [[04-PNJ/GalKahnridge]], [[04-PNJ/Goddrik]], [[04-PNJ/Haarnaal]], [[04-PNJ/Kog]], [[04-PNJ/Leayn]], [[04-PNJ/MageAldoran]], [[04-PNJ/Rinn]], [[04-PNJ/RoiGerald]], [[04-PNJ/RonanGuyobin]], [[04-PNJ/Sennrakol]], [[04-PNJ/Tei-nooh]], [[04-PNJ/Urghain]]
 
 ## poison
 

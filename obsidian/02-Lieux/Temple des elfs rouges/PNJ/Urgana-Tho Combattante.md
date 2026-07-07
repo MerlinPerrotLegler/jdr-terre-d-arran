@@ -38,6 +38,6 @@ Tenir la salle de la hache comme bastion de la force disciplinée. Elle forme le
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- Commandante de l'espadon : [[Kogra-Mara]]
+- Commandante de l'espadon : [[Kogra-Mara Commandante]]
 
 ---

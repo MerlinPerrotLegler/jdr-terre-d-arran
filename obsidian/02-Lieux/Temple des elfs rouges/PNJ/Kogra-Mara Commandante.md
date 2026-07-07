@@ -36,7 +36,7 @@ Préserver l'école de l'espadon et le code du combat transmis par les reliefs. 
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- École sœur (lourde) : [[Urgana-Tho]]
-- École sœur (double) : [[Tukara-Vei]]
+- École sœur (lourde) : [[Urgana-Tho Combattante]]
+- École sœur (double) : [[Tukara-Vei Danseuse]]
 
 ---

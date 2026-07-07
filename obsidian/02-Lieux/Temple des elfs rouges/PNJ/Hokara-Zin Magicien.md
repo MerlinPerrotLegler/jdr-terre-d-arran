@@ -40,6 +40,6 @@ Canaliser le feu de la montagne sans laisser déborder les passions destructrice
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- Homme du feu (flamme sacrée) : [[Kogara-Vuh]]
+- Homme du feu (flamme sacrée) : [[Kogara-Vuh Gardien]]
 
 ---

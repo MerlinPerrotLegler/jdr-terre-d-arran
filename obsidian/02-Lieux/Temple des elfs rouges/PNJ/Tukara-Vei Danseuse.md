@@ -36,6 +36,6 @@ Perfectionner l'art du double duel et transmettre la « danse » aux jeunes Kugo
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- Commandante de l'espadon : [[Kogra-Mara]]
+- Commandante de l'espadon : [[Kogra-Mara Commandante]]
 
 ---

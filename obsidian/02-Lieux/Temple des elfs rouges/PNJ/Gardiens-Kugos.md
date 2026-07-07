@@ -9,14 +9,14 @@ Huit descendants **[[Kugos]]** — ni Elfes rouges, ni orcs — qui veillent sur
 
 | École | PNJ | Monture | Sexe |
 |-------|-----|---------|------|
-| Espadon — Danseuse de la guerre | [[Kogra-Mara]] | Kagetsu | Femme |
-| Escrime double — Voltigeuse | [[Tukara-Vei]] | Sukaro | Femme |
-| Hache de guerre | [[Urgana-Tho]] | Gorthak | Femme |
-| Magie du feu — Lanceur de flamme | [[Hokara-Zin]] | Embrak | Homme |
-| Hast — Cavaliers / rôdeurs | [[Raku-Toru]] | Toru-Khan (+ aigle Karu) | Homme |
-| Moines combattants | [[Gempa-Sho]] | Shiro-Ta | Homme |
-| Officine — Médecin-druide | [[Pokuru-Ken]] | Poko | Homme |
-| Hommage du feu | [[Kogara-Vuh]] | Vuh-Ember | Homme |
+| Espadon — Danseuse de la guerre | [[Kogra-Mara Commandante]] | Kagetsu | Femme |
+| Escrime double — Voltigeuse | [[Tukara-Vei Danseuse]] | Sukaro | Femme |
+| Hache de guerre | [[Urgana-Tho Combattante]] | Gorthak | Femme |
+| Magie du feu — Lanceur de flamme | [[Hokara-Zin Magicien]] | Embrak | Homme |
+| Hast — Cavaliers / rôdeurs | [[Raku-Toru Cavalier]] | Toru-Khan (+ aigle Karu) | Homme |
+| Moines combattants | [[Gempa-Sho Moine]] | Shiro-Ta | Homme |
+| Officine — Médecin-druide | [[Pokuru-Ken Médecin]] | Poko | Homme |
+| Hommage du feu | [[Kogara-Vuh Gardien]] | Vuh-Ember | Homme |
 
 ## Tigre écarlate à trois queues
 

@@ -28,12 +28,12 @@ Calme absolu, presque déconcertant. Parle peu et lentement, comme s'il pesait c
 
 ## Motivation
 
-Garder l'équilibre intérieur du temple : la méditation dans la riposte. Il dialogue souvent avec [[Pokuru-Ken]] sur la frontière entre soin et self-défense.
+Garder l'équilibre intérieur du temple : la méditation dans la riposte. Il dialogue souvent avec [[Pokuru-Ken Médecin]] sur la frontière entre soin et self-défense.
 
 ## Liens
 
 - Peuple : [[Kugos]]
 - Temple : [[LeTemple]]
-- Médecin-druide : [[Pokuru-Ken]]
+- Médecin-druide : [[Pokuru-Ken Médecin]]
 
 ---
