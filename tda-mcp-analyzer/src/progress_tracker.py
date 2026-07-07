@@ -38,12 +38,13 @@ class Progress:
 
 
 def load(vault_path: str) -> Progress:
-    p = Path(vault_path) / _PROGRESS_FILE
+    vault = str(Path(vault_path).resolve())
+    p = Path(vault) / _PROGRESS_FILE
     if not p.exists():
-        return Progress(vault_path=vault_path)
+        return Progress(vault_path=vault)
     data = json.loads(p.read_text(encoding="utf-8"))
     progress = Progress(
-        vault_path=data.get("vault_path", vault_path),
+        vault_path=vault,
         entities=EntityCounts(**data.get("entities", {})),
         files_written=data.get("files_written", 0),
         conflicts=data.get("conflicts", []),
@@ -53,7 +54,9 @@ def load(vault_path: str) -> Progress:
 
 
 def save(progress: Progress) -> None:
-    p = Path(progress.vault_path) / _PROGRESS_FILE
+    vault = Path(progress.vault_path).resolve()
+    vault.mkdir(parents=True, exist_ok=True)
+    p = vault / _PROGRESS_FILE
     data = asdict(progress)
     p.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -61,6 +64,10 @@ def save(progress: Progress) -> None:
 def register_book(progress: Progress, book_id: str, total_chunks: int) -> None:
     for book in progress.books:
         if book.book_id == book_id:
+            if book.total_chunks != total_chunks:
+                book.total_chunks = total_chunks
+                book.processed_chunks = 0
+                book.done = False
             return
     progress.books.append(BookProgress(book_id=book_id, total_chunks=total_chunks))
 

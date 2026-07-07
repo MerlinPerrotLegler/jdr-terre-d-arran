@@ -1,15 +1,15 @@
 ---
-tags: [index]
+tags: [#index]
 ---
 
 # Index : Mecanique
 
-> Généré automatiquement. Mettre à jour après chaque analyse.
-
 ## Contenu
-
-<!-- Les fichiers de ce dossier apparaîtront ici après analyse -->
+| Nom | Description courte | Tags |
+|-----|-------------------|------|
+| [[01-Regles/Mecanique/UtilisationDeLEquipement]] | Maniement, encombrement et achat de l'équipement | #règle #équipement |
 
 ## Sous-dossiers
 
-<!-- Les sous-dossiers apparaîtront ici -->
+## Liens rapides MJ
+- [[01-Regles/Mecanique/UtilisationDeLEquipement]]

@@ -12,4 +12,7 @@ tags: [index]
 
 ## Sous-dossiers
 
-<!-- Les sous-dossiers apparaîtront ici -->
+- [[Archetypes/Combattants|Archétypes — Combattants]]
+  - [[Archetypes/Brute|Brute]]
+  - [[Archetypes/Champion|Champion]]
+  - [[Archetypes/Conquerant|Conquérant]]

@@ -1,5 +1,5 @@
 ---
-tags: [index, vault-root]
+tags: [#index, #vault-root]
 ---
 
 # Vault MJ — Terre d'Arran
@@ -18,6 +18,7 @@ Vault Obsidian pour Maître du Jeu, généré depuis les livres de règles offic
 | [[06-Equipement/INDEX\|06 — Équipement]] | Armes, armures, objets |
 | [[07-Magie/INDEX\|07 — Magie]] | Sorts, rituels, domaines |
 | [[08-Tables/INDEX\|08 — Tables]] | Tables aléatoires |
+| [[09-Tags/INDEX\|09 — Tags]] | Index global des tags du vault |
 
 ## Sources analysées
 

@@ -1,6 +1,8 @@
 """PDF extraction and chunking for Terre d'Arran rulebooks."""
 
 import re
+import contextlib
+import io
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -57,6 +59,8 @@ def extract_and_chunk(book_id: str, sources_path: str, chunk_size: int = 12000, 
         raise RuntimeError("PyMuPDF not installed. Run: pip install PyMuPDF")
 
     pdf_path = _find_pdf(book_id, sources_path)
+    fitz.TOOLS.mupdf_display_errors(False)
+    fitz.TOOLS.mupdf_display_warnings(False)
     doc = fitz.open(str(pdf_path))
 
     pages_text: list[tuple[int, str]] = []
@@ -167,6 +171,7 @@ def _ocr_page(page) -> str:
 
         pix = page.get_pixmap(dpi=200)
         img = Image.open(io.BytesIO(pix.tobytes("png")))
-        return pytesseract.image_to_string(img, lang="fra")
+        with contextlib.redirect_stderr(io.StringIO()):
+            return pytesseract.image_to_string(img, lang="fra")
     except Exception:
         return ""

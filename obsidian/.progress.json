@@ -1,24 +1,24 @@
 {
-  "vault_path": "../obsidian",
+  "vault_path": "/Users/Shared/code/JDR/jdr-terre-d-arran/obsidian",
   "books": [
     {
       "book_id": "Les Règles - TdA_LivretJoueur_compressed",
       "total_chunks": 57,
-      "processed_chunks": 0,
+      "processed_chunks": 4,
       "done": false
     }
   ],
   "entities": {
-    "profils": 19,
+    "profils": 50,
     "competences": 0,
     "traits": 0,
-    "pnj": 17,
-    "lieux": 14,
+    "pnj": 21,
+    "lieux": 32,
     "bestiaire": 0,
-    "equipement": 0,
+    "equipement": 30,
     "sorts": 0,
     "autres": 0
   },
-  "files_written": 34,
+  "files_written": 38,
   "conflicts": []
 }
