@@ -1,6 +1,6 @@
 ---
 tags: [#lieu, #temple, #donjon]
-faction: "[[ElfesRouges]] (héritage) / [[Kugos]] (gardiens actuels)"
+faction: "[[ElfesRouges]] (ancêtres) / [[Kugos]] (descendants, gardiens actuels)"
 montagne: "[[LaMontage]]"
 dangerosité: 4
 gardiens: "[[Gardiens-Kugos]]"
@@ -18,7 +18,9 @@ Des tourelles de garde jalonnent les espaces d'accès exigus. Des meurtrières, 
 
 ## Gardiens actuels : les Kugos
 
-Les occupants du temple ne sont **pas** des Elfes rouges. Ce ne sont pas des orcs non plus : ce sont des **[[Kugos]]**, créatures massives à la peau rouge carmin, lointains cousins des orcs mais sans crocs, régis par un code matriarcal strict ([voir le peuple Kugos](https://www.monde-aquilon.com/peuple/kugos/)). Descendants insolites de cette tradition guerrière, ils veillent aujourd'hui sur chaque salle. Voir [[Gardiens-Kugos]].
+Les occupants du temple sont les **[[Kugos]]** — les **seuls descendants** des [[ElfesRouges|Elfes rouges]] demeurés sur la montagne quand le reste du peuple s'exila vers [[Artoran]]. Massifs, peau rouge carmin, lointains cousins des orcs mais sans crocs, régis par un code matriarcal strict ([voir le peuple Kugos](https://www.monde-aquilon.com/peuple/kugos/)). Ils ne ressemblent plus aux figures élancées des bas-reliefs — mais c'est **leur** temple, **leur** lignée, **leur** devoir de le garder. Voir [[Gardiens-Kugos]].
+
+**Synthèse :** [[Temple des elfs rouges et les Kugos]]
 
 ---
 
@@ -80,3 +82,5 @@ Entre les salles et vers la statue, un gardien veille sur la flamme sacrée nour
 - Héritage : [[ElfesRouges]]
 - Gardiens : [[Kugos]] — [[Gardiens-Kugos]]
 - Sur le chemin depuis le monde extérieur : au-delà de [[Castlelek]], vers le domaine des Elfes rouges
+- **Scénario :** [[Scénario - La Montagne Noire]] · Index : [[Senario]]
+- Statue : [[Statue-de-la-guerriere]] · Marque : [[Marque - Le Sceau du Silence]]

@@ -26,7 +26,7 @@ Mais une prophétie annonce qu'**une prêtresse tombera avant que le fleuve ne p
 | Acte I — Elsémur | Arrivée, cour, départ | [[01 - Arrivée au palais d'Elsémur]] → [[04 - Les marchandes d'Elsémur]] |
 | Acte II — La mer | Tempête, Grouillants, mort de Nerynna | [[05 - La Tempête et les Grouillants]], [[06 - La Vague qui Prend — Mort de Nerynna]] |
 | Acte III — Blancherive & le Fleuve | Le port de réfugiés, le fleuve des géants | [[07 - Blancherive et le Fleuve des Géants]] |
-| Acte IV | *(⚠️ grosse partie manquante — à fournir)* | *à venir* |
+| Acte IV — La Montagne Noire | Temple, Marque, statue, Lame | [[Scénario - La Montagne Noire]] · [[Senario]] |
 
 ---
 
@@ -39,7 +39,8 @@ Mais une prophétie annonce qu'**une prêtresse tombera avant que le fleuve ne p
 5. [[05 - La Tempête et les Grouillants]]
 6. [[06 - La Vague qui Prend — Mort de Nerynna]]
 7. [[07 - Blancherive et le Fleuve des Géants]]
-8. *(Acte IV — à fournir)*
+8. [[Scénario - La Montagne Noire]] *(Acte IV — temple & statue)*
+9. *(Artoran — suite à fournir)*
 
 ---
 

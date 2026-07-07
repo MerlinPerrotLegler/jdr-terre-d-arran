@@ -29,4 +29,6 @@ Rencontre d'ogres lors de la poursuite vers le temple.
 
 ## Notes MJ
 
-<!-- Compléter avec le contexte de la scène de campagne -->
+Rencontre jouée **juste avant** le scénario [[Scénario - La Montagne Noire]] : les PJ viennent de vaincre cette bande lorsque des renforts ogres ou un second groupe les menace — **[[Raku-Toru Cavalier|Raku-Toru]]** intervient alors et les mène vers [[LaMontage|la montagne]].
+
+Index du temple : [[Senario]].

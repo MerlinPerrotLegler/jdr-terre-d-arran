@@ -30,7 +30,7 @@ Noble et théâtrale : elle parle comme on mène une parade, les mots pesés aut
 
 ## Motivation
 
-Préserver l'école de l'espadon et le code du combat transmis par les reliefs. Elle considère chaque parade comme un hommage aux Elfes rouges disparus et à la montagne [[LaMontage]].
+Préserver l'école de l'espadon et le code du combat transmis par les reliefs de ses **ancêtres elfes rouges**. Elle considère chaque parade comme un hommage à la lignée et à la montagne [[LaMontage]].
 
 ## Liens
 

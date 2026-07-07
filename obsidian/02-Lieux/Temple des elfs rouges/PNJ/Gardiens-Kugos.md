@@ -5,7 +5,11 @@ localisation: "[[LeTemple]]"
 
 # Index : Gardiens Kugos du Temple
 
-Huit descendants **[[Kugos]]** — ni Elfes rouges, ni orcs — qui veillent sur les écoles du [[LeTemple|temple des Elfes rouges]]. Chacun monte un **tigre écarlate à trois queues**.
+Huit **[[Kugos]]** — descendants des [[ElfesRouges|Elfes rouges]], gardiens des écoles du [[LeTemple|temple des Elfes rouges]]. Chacun monte un **tigre écarlate à trois queues**.
+
+**Autorité suprême :** [[La Voix - Prêtresse-chamane]] (prêtresse-chamane, au-dessus des gardiens).
+
+**Scénario :** [[Scénario - La Montagne Noire]] · Index : [[Senario]]
 
 | École | PNJ | Monture | Sexe |
 |-------|-----|---------|------|

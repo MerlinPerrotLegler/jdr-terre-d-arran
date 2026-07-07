@@ -9,7 +9,9 @@ source: "Notes de campagne"
 
 ## Le temps des Elfes rouges
 
-Avant leur chute et l'exil de leurs derniers survivants vers des lieux comme [[Artoran]], les Elfes rouges bâtirent sur cette montagne le cœur spirituel et guerrier de leur peuple. Ici, le combat n'était pas un choix parmi d'autres : c'était un art obligatoire, gravé dans la pierre noire et dans chaque geste de ceux qui gravissaient la pente. Le volcan, la forêt luxuriante qui l'entoure et la statue qui couronne le sommet formaient ensemble un sanctuaire où force, discipline et feu se tenaient en équilibre — comme le soleil et la lune dans la balance que brandit leur commandante de guerre.
+Avant leur chute et l'exil d'une partie de leurs survivants vers des lieux comme [[Artoran]], les Elfes rouges bâtirent sur cette montagne le cœur spirituel et guerrier de leur peuple. Ici, le combat n'était pas un choix parmi d'autres : c'était un art obligatoire, gravé dans la pierre noire. Le volcan, la forêt luxuriante et la statue au sommet formaient un sanctuaire où force, discipline et feu se tenaient en équilibre — comme le soleil et la lune dans la balance de la commandante.
+
+Ceux qui **restèrent** quand les autres partirent devinrent les **[[Kugos]]** — seuls descendants demeurés sur la montagne, gardiens du [[LeTemple|temple]] et de la [[Statue-de-la-guerriere|statue]].
 
 ---
 
@@ -36,3 +38,5 @@ Si vous parvenez à survoler la montagne, vous découvrez qu'un bassin de lave e
 Statue majestueuse représentant une Elfe — commandante de guerre, semble-t-il. D'une main elle brandit une épée ; de l'autre, une balance. Dans celle-ci, d'un côté le soleil, de l'autre la lune : la balance est à l'équilibre.
 
 Le chemin qui mène à la statue passe par le [[LeTemple|temple des Elfes rouges]], bâti sur les flancs de la montagne.
+
+**Scénario :** [[Scénario - La Montagne Noire]] · Index : [[Senario]]

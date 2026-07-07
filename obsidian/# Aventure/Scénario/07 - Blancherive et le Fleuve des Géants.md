@@ -347,4 +347,4 @@ Saélith ne sait pas tout. Elle voit des fragments — des images dans l'eau, de
 
 ---
 
-> Précédent : [[06 - La Vague qui Prend — Mort de Nerynna]] · Suite : *(Acte IV — à fournir)*
+> Précédent : [[06 - La Vague qui Prend — Mort de Nerynna]] · Suite : [[Scénario - La Montagne Noire]]

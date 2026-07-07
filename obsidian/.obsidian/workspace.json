@@ -13,15 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Lieux/Temple des elfs rouges/LeTemple.md",
+                "file": "02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru Cavalier.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LeTemple"
+              "title": "Raku-Toru Cavalier"
+            }
+          },
+          {
+            "id": "d3bab9b71f69211b",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "assets/temple-elfes-rouges/raku-toru-cavalier.png"
+              },
+              "icon": "lucide-image",
+              "title": "raku-toru-cavalier"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -183,20 +196,26 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "cb9140d33a8b0b0e",
+  "active": "d3bab9b71f69211b",
   "lastOpenFiles": [
+    "02-Lieux/Temple des elfs rouges/Temple des elfs rouges et les Kugos.md",
+    "02-Lieux/Temple des elfs rouges/Rituel chamanique - La Vision de la Statue.md",
+    "02-Lieux/Temple des elfs rouges/Marque - Le Sceau du Silence.md",
+    "02-Lieux/Temple des elfs rouges/Scénario - La Montagne Noire.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru Cavalier.md",
+    "02-Lieux/Temple des elfs rouges/LeTemple.md",
+    "02-Lieux/Temple des elfs rouges/Artefact - La Lame de l'Équilibre.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/La Voix - Prêtresse-chamane.md",
     "assets/temple-elfes-rouges/026f0721-220b-46ae-9526-c35e68bd5b9c.png",
     "assets/temple-elfes-rouges/288023b1-16d1-45ac-94e5-f0a87868e723.png",
     "assets/temple-elfes-rouges/ceyl.png",
     "assets/temple-elfes-rouges/gempa-sho-moine.png",
     "assets/temple-elfes-rouges/fort-en-ruine.png",
-    "02-Lieux/Temple des elfs rouges/LeTemple.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Gempa-Sho Moine.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Hokara-Zin Magicien.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Urgana-Tho Combattante.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Tukara-Vei Danseuse.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru Cavalier.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Kogara-Vuh Gardien.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Kogra-Mara Commandante.md",
     "02-Lieux/Temple des elfs rouges/PNJ/Pokuru-Ken Médecin.md",
@@ -210,11 +229,6 @@
     "# Aventure/Lore/Chant de la Création.md",
     "# Aventure/Lore/Elfes Bleus d'Elsémur.md",
     "# Aventure/Aventuriers/07_elfe_noir.md",
-    "# Aventure/Aventuriers/06_humaine_au_loup.md",
-    "# Aventure/Aventuriers/05_elfe_vert_magicien.md",
-    "# Aventure/Aventuriers/04_orque_archer.md",
-    "# Aventure/Aventuriers/03_naine_des_errants.md",
-    "# Aventure/Aventuriers/02_elfe_blanc.md",
     "# Aventure/Scénario",
     "# Aventure/Personnages",
     "# Aventure/Lore",
@@ -227,7 +241,6 @@
     "07-Runes",
     "assets/Les runes.jpg",
     "assets/temple-elfes-rouges/yunLui.png",
-    "assets/temple-elfes-rouges/YunLui.png",
     "09-Tags",
     "00-Sources/Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed.pdf",
     "00-Sources/Les Règles - TdA_LivretJoueur_compressed.pdf"
