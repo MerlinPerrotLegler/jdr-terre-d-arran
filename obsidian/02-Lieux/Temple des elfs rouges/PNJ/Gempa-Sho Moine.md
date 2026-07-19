@@ -1,16 +1,69 @@
 ---
 tags: [#pnj, #kugo]
-peuple: "[[Kugos]]"
+peuple: "[[Kurgos]]"
 rôle: "Moine combattant — Temple des Moines combattants"
 sexe: "Homme"
 localisation: "[[LeTemple]] — Temple des Moines combattants"
 école: "Moines combattants"
+niveau: 15
+profil: "[[Chaman]]"
 source: "Notes de campagne"
 ---
 
 # PNJ : Gempa-Sho
 
 ![[assets/temple-elfes-rouges/gempa-sho-moine.png]]
+
+**Kugo — Mystique / Combattant**
+**Niveau 15 — Chaman (Pugilat)**
+
+---
+
+## Caractéristiques
+
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| +7 / 24 | +8 / 26 | +6 / 22 | +1 / 12 | +6 / 22 | +2 / 14 |
+
+**DEF** 🛡 26 | **PV** 💚 120 | **Init.** 18
+**DV** d10 | **PC** 4 | **PM** 22
+
+**Trait kugo :** Endurance des cendres *(+3 PV par niveau)*
+
+---
+
+## Attaques
+
+- 🗡 **Contact** +21 *(mains nues)*
+- ✖ **Distance** +8
+- ⭕ **Magie** +13
+
+**Mains nues** — att. +21, DM **1d8+7** · Parade, Déséquilibre (renversement FOR diff. 17)
+
+---
+
+## Voies de profil *(rang 5 / 5 / 5)* — profil [[Chaman]]
+
+- [[Voie du Pugilat]] — Poing de fer (L), Projection (L), Riposte du moine
+- [[Voie des Forêts]] — Calme intérieur, Méditation active (L), Équilibre parfait
+- [[Voie de l'Alchimie]] — Endurance rituelle, Souffle du totem, Résilience
+
+## Capacité spéciale — *Riposte suspendue (L)*
+
+Réaction : quand une attaque au contact le rate, projection immédiate (FOR diff. 18) + 1d8+7 DM si la cible est renversée.
+
+### Monture : Shiro-Ta *(tigre écarlate, niveau 10)*
+
+**DEF** 20 | **PV** 84 | **Init.** 15 · Contact +17 · Rarement engagé au combat
+
+---
+
+## Équipement
+
+- Kimono de moine ouvert *(DEF +3, bonus DEX)*
+- Aucune arme
+
+---
 
 ## Description physique
 

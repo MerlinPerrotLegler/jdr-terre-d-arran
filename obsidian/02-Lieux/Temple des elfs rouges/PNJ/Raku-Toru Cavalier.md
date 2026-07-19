@@ -5,12 +5,69 @@ rôle: "Cavalier-rôdeur — École de la Hast (Cavaliers)"
 sexe: "Homme"
 localisation: "[[LeTemple]] — Temple de la Hast"
 école: "Hast"
+niveau: 15
+profil: "[[Rodeur]]"
 source: "Notes de campagne"
 ---
 
 # PNJ : Raku-Toru
 
 ![[assets/temple-elfes-rouges/raku-toru-cavalier.png]]
+
+**Kugo — Combattant**
+**Niveau 15 — Rôdeur (Cavalier)**
+
+---
+
+## Caractéristiques
+
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| +6 / 22 | +7 / 24 | +5 / 20 | +1 / 12 | +5 / 20 | +2 / 14 |
+
+**DEF** 🛡 23 | **PV** 💚 118 | **Init.** 17
+**DV** d10 | **PC** 3 | **PM** 0
+
+**Trait kugo :** Endurance des cendres *(+3 PV par niveau)*
+
+---
+
+## Attaques
+
+- 🗡 **Contact** +20 *(hast, à pied ou monté)*
+- ✖ **Distance** +19 *(javelots)*
+- ⭕ **Magie** +7
+
+**Hast de cavalerie** — att. +20, DM **1d10+6** · Allonge, Charge montée +2 att. / +1d6 DM
+
+---
+
+## Voies de profil *(rang 5 / 5 / 5)* — profil [[Rodeur]]
+
+- [[Voie de la Chasse]] — Traque (L), Pas silencieux, Lecture des pistes, lien avec Karu
+- [[Voie du Combat à deux armes]] — *(adaptée à la hast montée)* Enchaînement (L), Précision
+- [[Voie de la Maîtrise des armes]] — Maîtrise des lances (L), Focalisation (L), Portée étendue
+
+## Capacité spéciale — *Charge du bec rocheux (L)*
+
+Monté sur Toru-Khan : charge 20 m, attaque au contact avec deux d20 (garder le meilleur). Si réussie et cible ≤ taille Kugo : renversement (FOR diff. 18).
+
+### Monture : Toru-Khan *(tigre écarlate, niveau 12)*
+
+**DEF** 21 | **PV** 102 | **Init.** 16 · Contact +19, morsure **1d8+7** · Charge (L), Grimpeur expert
+
+### Compagnon : Karu *(aigle, niveau 8)*
+
+**DEF** 16 | **PV** 52 | **Init.** 18 · Griffes +14, DM **1d6+4** · Reconnaissance, Cri d'alerte
+
+---
+
+## Équipement
+
+- Haori de rôdeur *(DEF +5)*
+- Hast bois dur et fer *(1d10+6)* · Javelots *(×4, 1d6+6)*
+
+---
 
 ## Description physique
 

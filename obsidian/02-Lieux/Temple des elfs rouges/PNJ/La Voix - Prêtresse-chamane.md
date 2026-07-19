@@ -5,12 +5,69 @@ rôle: "Prêtresse-chamane — Autorité suprême du Temple / « La Voix »"
 sexe: "Femme"
 localisation: "[[LeTemple]] — Sanctuaire intérieur / chemin de la statue"
 titre: "La Voix (des ancêtres et de la flamme)"
+niveau: 15
+profil: "[[Prophete]]"
 source: "Notes de campagne"
 ---
 
 # PNJ : La Voix
 
 > *« Je ne parle pas pour moi. Je prête ma bouche à ceux qui n'en ont plus. Écoute-les, pas moi. »*
+
+**Kugo — Mystique**
+**Niveau 15 — Prophète / Chaman**
+
+---
+
+## Caractéristiques
+
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| +3 / 16 | +4 / 18 | +5 / 20 | +4 / 18 | +10 / 30 | +8 / 26 |
+
+**DEF** 🛡 21 | **PV** 💚 108 | **Init.** 14
+**DV** d8 | **PC** 5 | **PM** 58
+
+**Talent magique :** [[Flamme]] · **Incantation** 15
+
+**Trait kugo :** Endurance des cendres *(+3 PV par niveau)*
+
+---
+
+## Attaques
+
+- 🗡 **Contact** +12 *(bâton-brasero)*
+- ✖ **Distance** +8
+- ⭕ **Magie** +28
+
+**Bâton-brasero** — att. +12, DM **2d6+3 feu** · Porteur de la [[Marque - Le Sceau du Silence|Marque]]
+
+---
+
+## Voies de profil *(rang 5 / 5 / 5)* — profil [[Prophete]]
+
+- [[Voie de la Divination]] — Vision (L), Lecture des âmes (L), Prophétie
+- [[Voie de l'Envoûtement]] — Parole d'autorité (L), Serment (Marque), Contrainte
+- [[Voie du Mysticisme]] — Transe chamanique (L), Communion des ancêtres, Équilibre soleil/lune
+
+## Capacités spéciales
+
+**Lecture des âmes** — Aucun test de bluff ne fonctionne ; elle voit les intentions.
+
+**Sceau du silence (L)** — Imposée la [[Marque - Le Sceau du Silence|Marque]] ; geas du temple.
+
+**Voix des ancêtres (L)** — Une fois par jour. Tous les Kugos dans 100 m obtiennent +2 att./DEF (3 tours) ou les intrus CON diff. 20 ou *terreur*.
+
+**[Note MJ]** : en règle générale **ne combat pas** — à un mot, les huit gardiens interviennent. Stats fournies si confrontation exceptionnelle.
+
+---
+
+## Équipement
+
+- Manteau d'obsidienne et cuir brûlé *(DEF +6)*
+- Bâton-brasero (flamme de lave), spores rituelles
+
+---
 
 ## Rôle dans l'aventure
 
@@ -44,9 +101,9 @@ Garder l'héritage des Elfes rouges — **leur propre héritage** — et **l'éq
 
 ## Repères de jeu (MJ)
 
-- **Ne se bat pas** — mais elle n'en a pas besoin : à un mot d'elle, les huit gardiens et leurs tigres écarlates fondent sur les intrus. La combattre = arrêt de mort. Traitez-la comme un mur social, pas comme un combat.
-- **Sonde les intentions** : elle voit à travers les mensonges (aucun test de bluff ne fonctionne sur elle ; à l'inverse, la sincérité et l'honneur la fléchissent).
-- **Maîtresse de la Marque et du rituel** : voir le scénario [[Scénario - La Montagne Noire]].
+- **Ne se bat pas** en temps normal — mais voir stats ci-dessus si confrontation exceptionnelle.
+- **Sonde les intentions** : elle voit à travers les mensonges (aucun test de bluff ; sincérité et honneur la fléchissent).
+- **Maîtresse de la Marque et du rituel** : voir [[Scénario - La Montagne Noire]].
 
 ## Liens
 

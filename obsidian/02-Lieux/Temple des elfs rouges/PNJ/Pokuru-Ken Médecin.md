@@ -5,12 +5,72 @@ rôle: "Médecin-druide — Temple de l'Officine"
 sexe: "Homme"
 localisation: "[[LeTemple]] — Temple de l'Officine"
 école: "Officine"
+niveau: 15
+profil: "[[Druide]]"
 source: "Notes de campagne"
 ---
 
 # PNJ : Pokuru-Ken
 
 ![[assets/temple-elfes-rouges/pokuru-ken-medecin.png]]
+
+**Kugo — Mystique**
+**Niveau 15 — Druide (Officine)**
+
+---
+
+## Caractéristiques
+
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| +2 / 14 | +3 / 16 | +4 / 18 | +3 / 16 | +8 / 26 | +5 / 20 |
+
+**DEF** 🛡 20 | **PV** 💚 102 | **Init.** 13
+**DV** d8 | **PC** 3 | **PM** 50
+
+**Talent magique :** [[Flamme]] *(défensif)* · **Incantation** 15
+
+**Trait kugo :** Endurance des cendres *(+3 PV par niveau)*
+
+---
+
+## Attaques
+
+- 🗡 **Contact** +9 *(défensif)*
+- ✖ **Distance** +8
+- ⭕ **Magie** +26
+
+**Mains / herbes** — att. +9, DM **1d4+2** · Uniquement en défense
+
+---
+
+## Voies de profil *(rang 5 / 5 / 5)* — profil [[Druide]]
+
+- [[Voie des Arts druidiques]] — Soins (L), Neutraliser poison (L), Régénération
+- [[Voie des Forêts]] — Spores de la montagne (L), Peau d'écorce, Communier avec la nature
+- [[Voie du Compagnon animal]] — Poko *(tigre)*, Lien (L), Instinct partagé
+
+## Sorts emblématiques *(PM indicatifs)*
+
+| Sort                    | PM  | Effet                                                        |            |
+| ----------------------- | --- | ------------------------------------------------------------ | ---------- |
+| **Soins**               | 2   | 4d8+8 PV                                                     |            |
+| **Peau d'écorce**       | 3   | +4 DEF, 7 tours                                              |            |
+| **Spores visionnaires** | 4   | Transe rituelle (alliance avec [[La Voix - Prêtresse-chamane | La Voix]]) |
+| **Flamme cautérisante** | 2   | Stoppe saignement, 2d6 feu si nécessaire                     |            |
+
+### Monture : Poko *(tigre écarlate, niveau 8)*
+
+**DEF** 18 | **PV** 68 | **Init.** 14 · Contact +14 · Porteur de sacs, non combattif
+
+---
+
+## Équipement
+
+- Kimono de travail, tablier cuir *(DEF +3)*
+- Fioles, champignons, racines volcaniques
+
+---
 
 ## Description physique
 
