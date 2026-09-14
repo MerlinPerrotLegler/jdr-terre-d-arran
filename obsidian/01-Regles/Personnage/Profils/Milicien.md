@@ -25,3 +25,7 @@ Combattant d'élite capable de défendre les positions retranchées des plus hau
 - Armures lourdes
 - Armes de tir
 - Armes de guerre
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

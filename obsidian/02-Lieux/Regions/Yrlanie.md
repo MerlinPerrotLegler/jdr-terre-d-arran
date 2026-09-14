@@ -23,3 +23,7 @@ Constitué d'une multitude de clans, chacun dirigé par un chef aux ordres de l'
 - [[Fallberg]]
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p024_c008`)

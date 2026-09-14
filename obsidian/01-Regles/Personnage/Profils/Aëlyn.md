@@ -33,3 +33,15 @@ Ce premier scénario est spécifiquement conçu pour le personnage d'Aëlyn et n
 ## Notes MJ
 - Aëlyn est un personnage unique pour ce scénario.
 ```
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p015_c005`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p019_c006`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p024_c008`)

@@ -22,36 +22,36 @@ Chacune de ces lignées a hérité d'une connaissance partielle des runes. Aucun
 
 ## Tableau des runes
 
-| Rune | Signification |
-|------|--------------|
-| **Sarathai** | La rune du Monde Dragon, symbolisant défiance, inflexibilité. |
-| **Sariour** | Lune, magie, fortune, méfait, destruction engendrée par la nature. |
-| **Saroir** | Éternité, infinité, la flamme qui brûle tout ce qu'elle touche. |
-| **Quyl-Isha** | Larmes d'Isha, tristesse, pitié, endurance, deuil des enfants perdus. |
-| **Sethai** | Vol, vent, bruit dans les hautes montagnes. |
-| **Menlui** | Eau, vie, majesté, faiblesse, pluie torrentielle et tonnerre en haute montagne. |
-| **Thalui** | Haine ou vengeance. |
-| **Harathoi** | Jeunesse, énergie débordante, jalousie. |
-| **Lecai** | Lumière, noblesse d'âme, légèreté de l'être. |
-| **Arhain** | Ombre, nuit, furtivité, secret, perfidie. |
-| **Yenlui** | Équilibre, harmonie, Chaos. |
-| **Ceyl** | Loi, ordre, justice, passion, épée faisant couler le sang. |
-| **Caladai** | Symbole de la lignée des Rois, le Dragon des Flammes. |
-| **Urithair** | Destruction, conquête, sacrifice de l'innocence. |
-| **Senthoi** | Unité, loyauté, promesse rompue. |
-| **Elthrai** | Fatalité, espoir, destin inexorable. |
-| **Thanan** | Pouvoir caché, force intérieure, indécision. |
-| **Lacoi** | Puissance, gloire, peur de la mort. |
-| **Minaith** | Talent martial, spiritualité, la Voie Perdue. |
-| **Daroir** | Souvenir, mémoire, force de la pierre. |
-| **Lathain** | Orage, colère, douce averse annonçant le sommeil éternel. |
-| **Elui** | Fin ou négation. |
-| **Senlui** | Rapidité, précision. |
-| **Cynath** | Frisson, mort, silence, solitude. |
-| **Cython** | Le serpent, sagesse, savoir, futilité, symbole de Lileath. |
-| **Cadaith** | Grâce, pouvoir, symphonie des étoiles. |
-| **Asur** | La Flamme Éternelle, marque d'Asuryan, symbole de renaissance et de noblesse. |
-| **Oriour** | Sang, naissance. |
+| Rune          | Signification                                                                   |
+| ------------- | ------------------------------------------------------------------------------- |
+| **Sarathai**  | La rune du Monde Dragon, symbolisant défiance, inflexibilité.                   |
+| **Sariour**   | Lune, magie, fortune, méfait, destruction engendrée par la nature.              |
+| **Saroir**    | Éternité, infinité, la flamme qui brûle tout ce qu'elle touche.                 |
+| **Quyl-Isha** | Larmes d'Isha, tristesse, pitié, endurance, deuil des enfants perdus.           |
+| **Sethai**    | Vol, vent, bruit dans les hautes montagnes.                                     |
+| **Menlui**    | Eau, vie, majesté, faiblesse, pluie torrentielle et tonnerre en haute montagne. |
+| **Thalui**    | Haine ou vengeance.                                                             |
+| **Harathoi**  | Jeunesse, énergie débordante, jalousie.                                         |
+| **Lecai**     | Lumière, noblesse d'âme, légèreté de l'être.                                    |
+| **Arhain**    | Ombre, nuit, furtivité, secret, perfidie.                                       |
+| **Yenlui**    | Équilibre, harmonie, Chaos.                                                     |
+| **Ceyl**      | Loi, ordre, justice, passion, épée faisant couler le sang.                      |
+| **Caladai**   | Symbole de la lignée des Rois, le Dragon des Flammes.                           |
+| **Urithair**  | Destruction, conquête, sacrifice de l'innocence.                                |
+| **Senthoi**   | Unité, loyauté, promesse rompue.                                                |
+| **Elthrai**   | Fatalité, espoir, destin inexorable.                                            |
+| **Thanan**    | Pouvoir caché, force intérieure, indécision.                                    |
+| **Lacoi**     | Puissance, gloire, peur de la mort.                                             |
+| **Minaith**   | Talent martial, spiritualité, la Voie Perdue.                                   |
+| **Daroir**    | Souvenir, mémoire, force de la pierre.                                          |
+| **Lathain**   | Orage, colère, douce averse annonçant le sommeil éternel.                       |
+| **Elui**      | Fin ou négation.                                                                |
+| **Senlui**    | Rapidité, précision.                                                            |
+| **Cynath**    | Frisson, mort, silence, solitude.                                               |
+| **Cython**    | Le serpent, sagesse, savoir, futilité, symbole de Lileath.                      |
+| **Cadaith**   | Grâce, pouvoir, symphonie des étoiles.                                          |
+| **Asur**      | La Flamme Éternelle, marque d'Asuryan, symbole de renaissance et de noblesse.   |
+| **Oriour**    | Sang, naissance.                                                                |
 
 ---
 

@@ -25,3 +25,7 @@ Le noble est un aristocrate, membre de la caste dirigeante de son peuple, aussi 
 - Armures lourdes
 - Armes de guerre lourdes
 - Armes d'hast
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

@@ -25,3 +25,7 @@ Les gardes du corps existent dans la majorité des communautés plus ou moins ci
 - Armures lourdes
 - Armes de guerre
 - Armes de tir
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

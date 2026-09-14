@@ -25,3 +25,7 @@ Le porte-bouclier est un titre qui désigne traditionnellement les guerriers nai
 - Armures lourdes
 - Armes de guerre
 - Armes de guerre lourdes
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

@@ -27,3 +27,7 @@ L'aumônière est une mystique ayant fait le choix surprenant de combattre sur l
 
 ## Formations martiales
 - Armes de guerre lourdes
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

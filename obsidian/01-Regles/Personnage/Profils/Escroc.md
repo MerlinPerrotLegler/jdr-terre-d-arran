@@ -24,3 +24,7 @@ source: "Livret Joueur, p. 58"
 ## Formations martiales
 - Armures légères
 - Armes de duel
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

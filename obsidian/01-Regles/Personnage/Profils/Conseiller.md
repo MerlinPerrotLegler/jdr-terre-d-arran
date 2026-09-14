@@ -27,3 +27,7 @@ Le conseiller est naturellement ouvert aux autres cultures et utilise ses connai
 
 ## Formations martiales
 - Armes de jet
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

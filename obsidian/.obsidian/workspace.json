@@ -10,15 +10,17 @@
           {
             "id": "cb9140d33a8b0b0e",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Lieux/Temple des elfs rouges/Statue-de-la-guerriere.md",
+                "file": "# Aventure/Scénario/08 - Les efles sylvain de Birkanie.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Statue-de-la-guerriere"
+              "title": "08 - Les efles sylvain de Birkanie"
             }
           },
           {
@@ -31,6 +33,69 @@
               },
               "icon": "lucide-image",
               "title": "kogra-mara-espadon"
+            }
+          },
+          {
+            "id": "08128c5183083c58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "07-Runes/Runes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Runes"
+            }
+          },
+          {
+            "id": "fad9dc619478659c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "07-Runes/Runes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Runes"
+            }
+          },
+          {
+            "id": "2e2df93be11a5bc7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-Sources/INDEX.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "INDEX"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "9e22c523b7634e99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be4fab65e0d18fff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sans titre 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sans titre 1"
             }
           }
         ]
@@ -53,7 +118,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorateur de fichiers"
@@ -65,7 +132,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "foret",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -195,25 +262,30 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "cb9140d33a8b0b0e",
+  "active": "be4fab65e0d18fff",
   "lastOpenFiles": [
-    "# Aventure/Scénario/Sans titre.md",
+    "00-Sources/INDEX.md",
+    "Sans titre 1.md",
+    "# Aventure/Scénario/08 - Les efles sylvain de Birkanie.md",
+    "07-Runes/Runes.md",
+    "00-Sources/Les Règles - TdA_LivretJoueur_compressed.pdf",
+    "assets/temple-elfes-rouges/kogra-mara-espadon.png",
+    "02-Lieux/Temple des elfs rouges/PNJ/Urgana-Tho Combattante.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Tukara-Vei Danseuse.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru Cavalier.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Pokuru-Ken Médecin.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/La Voix - Prêtresse-chamane.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Kogra-Mara Commandante.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Kogara-Vuh Gardien.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Hokara-Zin Magicien.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Gempa-Sho Moine.md",
+    "02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos.md",
     "02-Lieux/Temple des elfs rouges/Statue-de-la-guerriere.md",
+    "# Aventure/Scénario/Sans titre.md",
     "02-Lieux/Temple des elfs rouges/Scénario - La Montagne Noire.md",
     "02-Lieux/Temple des elfs rouges/Rituel chamanique - La Vision de la Statue.md",
     "02-Lieux/Temple des elfs rouges/Marque - Le Sceau du Silence.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Raku-Toru Cavalier.md",
-    "assets/temple-elfes-rouges/kogra-mara-espadon.png",
-    "02-Lieux/Temple des elfs rouges/PNJ/Kogra-Mara Commandante.md",
     "# Aventure/00 - INDEX & Synopsis.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Urgana-Tho Combattante.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Hokara-Zin Magicien.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Gempa-Sho Moine.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Kogara-Vuh Gardien.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/La Voix - Prêtresse-chamane.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Pokuru-Ken Médecin.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Tukara-Vei Danseuse.md",
-    "02-Lieux/Temple des elfs rouges/PNJ/Gardiens-Kugos.md",
     "02-Lieux/Temple des elfs rouges/Artefact - La Lame de l'Équilibre.md",
     "02-Lieux/Temple des elfs rouges/LaMontage.md",
     "assets/temple-elfes-rouges/urgana-tho-hache.png",
@@ -227,10 +299,6 @@
     "assets/temple-elfes-rouges/ceyl.png",
     "assets/temple-elfes-rouges/gempa-sho-moine.png",
     "# Aventure/Lore/Blancherive (Blanche Paix).md",
-    "# Aventure/Personnages/06 - Nerynna (prêtresse-capitaine).md",
-    "# Aventure/Personnages/05 - Prince cadet Eryndel.md",
-    "# Aventure/Personnages/04 - Princesse Saelith.md",
-    "# Aventure/Personnages/03 - Prince héritier Athé'non.md",
     "# Aventure/Scénario",
     "# Aventure/Personnages",
     "# Aventure/Lore",
@@ -241,7 +309,6 @@
     "assets/temple-elfes-rouges/statut-de-la-guerriere-vision.png",
     "07-Runes",
     "09-Tags",
-    "00-Sources/Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed.pdf",
-    "00-Sources/Les Règles - TdA_LivretJoueur_compressed.pdf"
+    "00-Sources/Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed.pdf"
   ]
 }

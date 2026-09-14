@@ -27,3 +27,7 @@ Guide mystérieux, le prophète lit l'avenir dans le fil de l'eau, le chant de l
 
 ## Formations martiales
 - Armures légères
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p066_c019`)

@@ -24,3 +24,7 @@ Le trappeur est un chasseur spécialisé dans la pose et le désamorçage des pi
 ## Formations martiales
 - Armures légères
 - Armes de guerre
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

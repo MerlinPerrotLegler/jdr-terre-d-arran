@@ -27,3 +27,7 @@ L'ombre-lame serait une assassine qui utiliserait la magie pour parvenir à ses 
 
 ## Formations martiales
 - Armes de duel
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

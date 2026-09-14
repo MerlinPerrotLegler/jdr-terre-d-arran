@@ -27,3 +27,7 @@ L'alchimiste — sous ses airs de savante folle ou d'hérétique — ne cherche 
 
 ## Formations martiales
 - Armures légères
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

@@ -27,3 +27,7 @@ Rares sont les arts mystiques aussi répudiés que ceux en rapport avec la mort.
 
 ## Formations martiales
 - Armures légères
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

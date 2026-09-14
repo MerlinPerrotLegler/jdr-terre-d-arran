@@ -24,3 +24,7 @@ L'art du commerce est ancestral mais n'a jamais été aussi influent et détermi
 ## Formations martiales
 - Armures légères
 - Armes de tir
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

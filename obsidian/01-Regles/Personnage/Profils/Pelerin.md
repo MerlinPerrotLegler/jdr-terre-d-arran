@@ -27,3 +27,7 @@ Le pèlerin erre sur les routes des Terres d'Arran en quête de spiritualité. I
 
 ## Formations martiales
 - Armes de tir
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p061_c018`)

@@ -27,3 +27,7 @@ La chaman utilise les forces occultes de la nature pour endurcir son corps et af
 
 ## Formations martiales
 - Armures légères
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p066_c019`)

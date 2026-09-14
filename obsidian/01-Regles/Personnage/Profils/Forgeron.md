@@ -25,3 +25,7 @@ Plus qu'un art, le travail du métal est un véritable mode de vie pour la forge
 - Armures lourdes
 - Armes de guerre
 - Armes de guerre lourdes
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

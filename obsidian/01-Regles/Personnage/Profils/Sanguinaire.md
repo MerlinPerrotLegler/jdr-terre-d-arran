@@ -25,3 +25,7 @@ Le sanguinaire n'est que violence, rage et puissance à l'état brut. Souvent pr
 - Armures légères
 - Armes de guerre lourdes
 - Armes de jet
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p054_c017`)

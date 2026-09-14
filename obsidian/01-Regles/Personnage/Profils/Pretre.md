@@ -27,3 +27,7 @@ source: "Livret Joueur, p. 64"
 
 ## Formations martiales
 - Armes de tir
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p066_c019`)
