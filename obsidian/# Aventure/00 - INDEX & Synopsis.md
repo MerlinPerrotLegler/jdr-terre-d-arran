@@ -27,6 +27,8 @@ Mais une prophétie annonce qu'**une prêtresse tombera avant que le fleuve ne p
 | Acte II — La mer | Tempête, Grouillants, mort de Nerynna | [[05 - La Tempête et les Grouillants]], [[06 - La Vague qui Prend — Mort de Nerynna]] |
 | Acte III — Blancherive & le Fleuve | Le port de réfugiés, le fleuve des géants | [[07 - Blancherive et le Fleuve des Géants]] |
 | Acte IV — La Montagne Noire | Temple, Marque, statue, Lame | [[Scénario - La Montagne Noire]] · [[Senario]] |
+| Acte V — Birkanie | Forêt de Berkman, sylvains, Théâtre | [[08 - Les efles sylvain de Birkanie]] · [[08bis - Le théâtre de Birkanie]] |
+| Acte VI — Mangeurs de plaine | Route magique, plaine, chaîne, seuil du sanctuaire | [[09 - Territoire des mangeurs de plaine]] |
 
 ---
 
@@ -40,13 +42,16 @@ Mais une prophétie annonce qu'**une prêtresse tombera avant que le fleuve ne p
 6. [[06 - La Vague qui Prend — Mort de Nerynna]]
 7. [[07 - Blancherive et le Fleuve des Géants]]
 8. [[Scénario - La Montagne Noire]] *(Acte IV — temple & statue)*
-9. *(Artoran — suite à fournir)*
+9. [[08 - Les efles sylvain de Birkanie]] *(Acte V — Berkman)*
+10. [[08bis - Le théâtre de Birkanie]] *(Acte V — rituel du schisme)*
+11. [[09 - Territoire des mangeurs de plaine]] *(Acte VI — plaine & chaîne)*
+12. *(Sanctuaire des premiers Elfes blancs — suite à fournir)*
 
 ---
 
 ## Dossiers annexes
 
-- **Lore/** — [[Elfes Bleus d'Elsémur]], [[Blancherive (Blanche Paix)]], [[Chant de la Création]]
+- **Lore/** — [[Elfes Bleus d'Elsémur]], [[Blancherive (Blanche Paix)]], [[Chant de la Création]], [[Foret de Berkman]], [[Territoire des Mangeurs de plaine]]
 - **Personnages/** — la famille royale d'Elsémur, Nerynna
 - **Aventuriers/** — les fiches des joueurs
 - **Ennemis/** — le bestiaire ogre du Fleuve des Géants

@@ -6,7 +6,7 @@ source: "Notes de campagne — Les elfes sylvains de Birkanie"
 
 # Forêt de Berkman — Domaine des Ski'élhé
 
-> Cadre de l'Acte : [[../Scénario/08 - Les efles sylvain de Birkanie]].
+> Cadre de l'Acte : [[../Scénario/08 - Les efles sylvain de Birkanie]]. Théâtre : [[../Scénario/08bis - Le théâtre de Birkanie]]. Suite : [[../Scénario/09 - Territoire des mangeurs de plaine]].
 
 ## Situation
 

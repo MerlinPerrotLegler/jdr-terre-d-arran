@@ -21,7 +21,7 @@ source: "Notes de campagne — Les elfes sylvains de Birkanie"
 | ------------------ | -------------------------- | -------------- |
 | V.a — La lisière   | Extérieur de la forêt      | ½ à 1 session  |
 | V.b — Les Ski'élhé | Profondeurs de Berkman     | 1 à 2 sessions |
-| V.c — Le cœur      | Domaine des Elfes sylvains | 1 session      |
+| V.c — Le cœur      | Cité sylvaine, [[08bis - Le théâtre de Birkanie\|Théâtre]] | 1 session + rituel |
 
 
 ---
@@ -393,7 +393,28 @@ On vous laisse sous un auvent de lianes. Pas d'auberge. Pas de feu de camp — l
 
 La nuit, les runes des grands arbres du cœur **pulsent** très faiblement. Pas comme à Blancherive. Ici, ce n'est pas la lune qui charge. C'est la forêt elle-même qui *respire* à travers les sillons.
 
-**[Note MJ]** : Moment calme. Laissez un PJ elfe (s'il y en a) recevoir un murmure — un fragment de mémoire du schisme, sans explication complète. Les non-elfes rêvent de racines qui les tiennent. Au matin, on les escorte jusqu'à une issue — ou on leur donne la suite de leur quête.
+**[Note MJ]** : Moment calme. Laissez un PJ elfe (s'il y en a) recevoir un murmure — un fragment de mémoire du schisme, sans explication complète. Les non-elfes rêvent de racines qui les tiennent. Au matin : le **Théâtre** ([[08bis - Le théâtre de Birkanie]]), puis l'escorte vers l'issue — et vers [[09 - Territoire des mangeurs de plaine|la Route du Souffle]].
+
+---
+
+## Scène 8.10 — Le Théâtre de Sariour
+
+> **Jouer la pièce complète :** [[08bis - Le théâtre de Birkanie]].
+>
+> Neuf masques, neuf runes, un drame. À la fin il n'en reste que deux (**Saroir**, **Daroir**). C'est le schisme des **Elf**, pas un résumé.
+
+**Version courte** *(si la table n'a vraiment pas le temps — 5 min)* : attribuer seulement quatre gestes, tracer **Sethai**, ouvrir la Route. On perd le mythe.
+
+
+| Rôle (version courte) | Ce qu'il fait | Ce qu'il *laisse* |
+|-----------------------|---------------|-------------------|
+| **Saroir** — celle qui reste | Pose la main sur le tronc. Refuse de partir. | La forêt. Berkman. |
+| **Menlui** — celle qui prend la mer | Tourne le dos. Geste de l'eau. | Les Elfes bleus. Elsémur. |
+| **Daroir** — celle qui marche dans le vent | Traverse le cercle sans regarder en arrière. | Les **premiers Elfes blancs**. Le sanctuaire. |
+| Les autres | Chœur. Ils *voient* quand même. | Le poids du regard. |
+
+
+**[Note MJ]** : Quiconque a tenu un rôle (même éteint, même le chœur) *voit* la Route du Souffle au matin — sans test. Suite : [[09 - Territoire des mangeurs de plaine]].
 
 ---
 
@@ -681,5 +702,5 @@ Les runes de Berkman ne sont pas celles de Saélith (lunaires, de dissimulation)
 
 ---
 
-> Précédent : [[07 - Blancherive et le Fleuve des Géants]] · Lieu : [[Foret de Berkman]] · Kjivirni · Runes : [[Runes|Les Runes elfiques]]
+> Précédent : [[07 - Blancherive et le Fleuve des Géants]] · Théâtre : [[08bis - Le théâtre de Birkanie]] · Suivant : [[09 - Territoire des mangeurs de plaine]] · Lieu : [[Foret de Berkman]] · Kjivirni · Runes : [[Runes|Les Runes elfiques]]
 
