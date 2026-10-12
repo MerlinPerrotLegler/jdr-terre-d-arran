@@ -17,7 +17,7 @@ Bonus de capacité applicable aux tests de crochetage (DEX) — mentionné pour 
 Tests de crochetage de serrures.
 
 ## Interactions
-- Synergies avec : [[Crochetage]]
+- Synergies avec : [[Crocheter]], [[Crochetage]]
 
 ## Exemple d'utilisation
 Crocheter une serrure DEX 15 (§09) ou DEX 10 (§11) dans le [[Manoir du Maester]].

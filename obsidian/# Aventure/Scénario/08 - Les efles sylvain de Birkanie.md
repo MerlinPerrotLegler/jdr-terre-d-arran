@@ -397,24 +397,26 @@ La nuit, les runes des grands arbres du cœur **pulsent** très faiblement. Pas 
 
 ---
 
-## Scène 8.10 — Le Théâtre de Sariour
+## Scène 8.10 — Le Théâtre du Senthoi
 
-> **Jouer la pièce complète :** [[08bis - Le théâtre de Birkanie]].
+> **Jouer la pièce complète :** script joueurs [[08bis - Le théâtre de Birkanie - script]] · notes MJ [[08bis - Le théâtre de Birkanie]].
 >
-> Neuf masques, neuf runes, un drame. À la fin il n'en reste que deux (**Saroir**, **Daroir**). C'est le schisme des **Elf**, pas un résumé.
+> Huit joies. Arhain. Un jugement. Daroir devient Quyl-Isha. Un se brise *là*. Les acteurs ne sont que des elfes ou des dieux.
 
-**Version courte** *(si la table n'a vraiment pas le temps — 5 min)* : attribuer seulement quatre gestes, tracer **Sethai**, ouvrir la Route. On perd le mythe.
+**Version courte** *(si la table n'a vraiment pas le temps — 5 min)* : six gestes, tracer **Sethai**, ouvrir la Route. On perd les cristaux.
 
 
 | Rôle (version courte) | Ce qu'il fait | Ce qu'il *laisse* |
 |-----------------------|---------------|-------------------|
-| **Saroir** — celle qui reste | Pose la main sur le tronc. Refuse de partir. | La forêt. Berkman. |
-| **Menlui** — celle qui prend la mer | Tourne le dos. Geste de l'eau. | Les Elfes bleus. Elsémur. |
-| **Daroir** — celle qui marche dans le vent | Traverse le cercle sans regarder en arrière. | Les **premiers Elfes blancs**. Le sanctuaire. |
-| Les autres | Chœur. Ils *voient* quand même. | Le poids du regard. |
+| **Yenlui** — celui qui ne bouge pas | Pose la main sur le tronc. Refuse de partir. | La forêt. Berkman. |
+| **Menlui** — celle qui prend l'eau | Tourne le dos. Geste du flot. | Les Elfes bleus. Elsémur. |
+| **Caladai** — celui qui marche | Roi vers le dragon. Sans sa femme. | Les **premiers Elfes blancs**. Le sanctuaire. |
+| **Arhain** | Aucune joie. Jugé. Masque à terre. | Le premier Noir. |
+| **Ceyl** + **Daroir→Quyl-Isha** | Épée. Puis le masque-larme. Un voile. | Un brisé pour de bon. |
+| **Senthoi** *(dieu)* | Le nœud **casse**. | La promesse rompue. |
 
 
-**[Note MJ]** : Quiconque a tenu un rôle (même éteint, même le chœur) *voit* la Route du Souffle au matin — sans test. Suite : [[09 - Territoire des mangeurs de plaine]].
+**[Note MJ]** : Quiconque a tenu un rôle (Huit, dieu, chœur) *voit* la Route du Souffle au matin — sans test. Suite : [[09 - Territoire des mangeurs de plaine]].
 
 ---
 
@@ -641,7 +643,7 @@ Base **Nuée de rats** (LdM p. 102), NC 2 → variante oiseaux **NC 3** :
 | Sous-bois             | Champ d'evergyls → Nuée d'oiseaux p. 102 | Silence forcé ; si bruit → nuée.           |
 | Marche vers le cœur   | Rampant *(lore)* / menace narrative      | Ronger un Ski'élhé — dilemme.              |
 | Canopée               | Wampür p. 111 (×2–4)                     | Nuée courte ; sylvains en appui.           |
-| Lieu sacré / fragment | Dryade p. 80                             | Endormie ; Sariour pulse — un doigt bouge. |
+| Lieu sacré / nœud Senthoi | Dryade p. 80                          | Endormie ; à l'Acte IV du Théâtre, un doigt bouge. |
 
 
 ---

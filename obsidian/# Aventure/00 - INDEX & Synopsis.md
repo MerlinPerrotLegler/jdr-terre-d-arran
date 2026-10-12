@@ -43,7 +43,7 @@ Mais une prophétie annonce qu'**une prêtresse tombera avant que le fleuve ne p
 7. [[07 - Blancherive et le Fleuve des Géants]]
 8. [[Scénario - La Montagne Noire]] *(Acte IV — temple & statue)*
 9. [[08 - Les efles sylvain de Birkanie]] *(Acte V — Berkman)*
-10. [[08bis - Le théâtre de Birkanie]] *(Acte V — rituel du schisme)*
+10. [[08bis - Le théâtre de Birkanie]] *(Acte V — Théâtre du Senthoi)*
 11. [[09 - Territoire des mangeurs de plaine]] *(Acte VI — plaine & chaîne)*
 12. *(Sanctuaire des premiers Elfes blancs — suite à fournir)*
 

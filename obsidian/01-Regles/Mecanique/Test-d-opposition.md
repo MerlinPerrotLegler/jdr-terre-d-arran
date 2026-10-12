@@ -16,15 +16,15 @@ Quand plusieurs adversaires s'opposent directement : chacun fait un test ; le pl
 ## Tableau de référence — exemples
 | Situation | Opposition |
 |-----------|------------|
-| Bras de fer | FOR vs FOR |
-| Convaincre | CHA vs CHA |
-| Course (endurance) | CON vs CON |
-| Course (sprint) | DEX vs DEX |
-| Immobiliser | FOR vs FOR (après attaque au contact réussie) |
-| Cartes | INT vs INT |
-| Ligoter | DEX vs DEX |
-| Mentir/bluffer | CHA vs INT |
-| Passer inaperçu | DEX vs SAG |
+| [[Bras de fer]] | FOR vs FOR |
+| [[Convaincre]] | CHA vs CHA |
+| [[Course à pied]] (endurance) | CON vs CON |
+| [[Course à pied]] (sprint) | DEX vs DEX |
+| [[Immobiliser]] | FOR vs FOR (après attaque au contact réussie) |
+| [[Jouer aux cartes]] | INT vs INT |
+| [[Ligoter]] | DEX vs DEX |
+| [[Mentir]] / [[Bluffer]] | CHA vs INT |
+| [[Passer inaperçu]] | DEX vs SAG |
 
 ## Interactions avec d'autres règles
 - Lié à : [[Série de tests]], [[Réussite critique]]

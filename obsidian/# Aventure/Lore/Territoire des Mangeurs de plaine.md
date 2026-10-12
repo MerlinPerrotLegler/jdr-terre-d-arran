@@ -32,7 +32,9 @@ Leur dieu est le **Grand Souffle** — imperceptible comme la brise permanente q
 
 ## Les sanpurochs
 
-Montures **carnivores** endémiques. Fougueuses. Seuls les Mangeurs savent les dompter. Hors Livre du Meneur — fiche de campagne dans [[../Scénario/09 - Territoire des mangeurs de plaine]].
+Montures **carnivores** endémiques. Fougueuses. Seuls les Mangeurs savent les dompter. Hors Livre du Meneur — fiches : [[../Ennemis/Mangeurs de plaine/INDEX|Mangeurs de plaine]] ([[../Ennemis/Mangeurs de plaine/Sanpuroch|Sanpuroch]], Chef, Rabatteur, Archer, Dompteur + rapaces) dans [[../Scénario/09 - Territoire des mangeurs de plaine]].
+
+Une **famille de chasse** typique : un chef (commandement), des rabatteurs à la hast, des archers du vent, un dompteur et ses rapaces — tous montés.
 
 ## L'Ourann tout près
 
@@ -42,6 +44,6 @@ En bordure de Birkanie / est de l'Ourann survivent aussi quelques **centaures** 
 
 ## Le sanctuaire des premiers Elfes blancs
 
-Les sylvains de Berkman indiquent, par le Théâtre de Sariour ([[../Scénario/08bis - Le théâtre de Birkanie]]), une **route magique** (rune **Sethai**) jusqu'à un sanctuaire antérieur au schisme. Il se tient dans la chaîne — pierre, vent, mémoire. Détail de jeu : [[../Scénario/09 - Territoire des mangeurs de plaine]].
+Les sylvains de Berkman indiquent, par le Théâtre du Senthoi ([[../Scénario/08bis - Le théâtre de Birkanie]]), une **route magique** (rune **Sethai**) jusqu'à un sanctuaire antérieur au schisme. Il se tient dans la chaîne — pierre, vent, mémoire : le geste de **Daroir** et de **Caladai**. Détail de jeu : [[../Scénario/09 - Territoire des mangeurs de plaine]].
 
 > Les Elfes blancs d'aujourd'hui sont originaires des îles de l'Ouest ([[Elfes-blancs]]). Ce sanctuaire n'est pas leur cité actuelle. C'est un *reste* : l'endroit où ceux qui allaient devenir Blancs ont quitté la forêt pour le vent.

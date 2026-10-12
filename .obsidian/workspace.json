@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "9ffce10a9414ca8a",
+        "id": "ea8e348dc0a4f7b5",
         "type": "tabs",
         "children": [
           {
-            "id": "8344a91de7bc4ce4",
+            "id": "65c92cf3ec09effc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "type": "pdf",
+              "state": {
+                "file": "obsidian/00-Sources/Les Règles - TdA_LivretJoueur_compressed.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Les Règles - TdA_LivretJoueur_compressed"
             }
           }
         ]
@@ -51,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Birk",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 485.28515625
   },
   "right": {
     "id": "72aeb5c815c8b100",
@@ -175,9 +177,54 @@
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false
+      "bases:Créer une nouvelle base": false,
+      "audio-recorder:Démarrer / arrêter l'enregistrement": false,
+      "workspaces:Gérer les espaces de travail": false,
+      "markdown-importer:Ouvrir l'importateur Markdown": false
     }
   },
-  "active": "8344a91de7bc4ce4",
-  "lastOpenFiles": []
+  "active": "65c92cf3ec09effc",
+  "lastOpenFiles": [
+    "obsidian/# Aventure/Scénario/09 - Territoire des mangeurs de plaine.md",
+    "obsidian/# Aventure/Scénario/08bis - Le théâtre de Birkanie - script v2.md",
+    "obsidian/# Aventure/Scénario/08bis - Le théâtre de Birkanie.md",
+    "obsidian/# Aventure/00 - INDEX & Synopsis.md",
+    "obsidian/assets/foret Birkman/4 - Petit etre.png",
+    "obsidian/assets/foret Birkman/4 - Capitale.png",
+    "obsidian/assets/foret Birkman/3 - petit village.png",
+    "obsidian/assets/foret Birkman/1 - Petit etre.png",
+    "obsidian/assets/foret Birkman/Danse - elf 3.png",
+    "obsidian/assets/foret Birkman/Danse - elf 2.png",
+    "obsidian/assets/foret Birkman/Danse - elf 1.png",
+    "obsidian/assets/foret Birkman/3 - Petit etre.png",
+    "obsidian/assets/foret Birkman/2 - Petit etre.png",
+    "obsidian/assets/foret Birkman/2 - grand sauvage.png",
+    "obsidian/assets/runes",
+    "obsidian/01-Regles/Personnage/Competences/INDEX.md",
+    "obsidian/01-Regles/Personnage/Competences",
+    "obsidian/01-Regles/Competences/Observer.md",
+    "obsidian/01-Regles/Competences/Séduire.md",
+    "obsidian/01-Regles/Competences/Négocier.md",
+    "obsidian/01-Regles/Competences/Pister.md",
+    "obsidian/01-Regles/Competences/Chaparder.md",
+    "obsidian/01-Regles/Competences/Équilibre.md",
+    "obsidian/01-Regles/Competences/Mentir.md",
+    "obsidian/01-Regles/Competences/Passer-inaperçu.md",
+    "obsidian/01-Regles/Competences/Ligoter.md",
+    "obsidian/01-Regles/Competences/Jouer-aux-cartes.md",
+    "obsidian/01-Regles/Competences/Immobiliser.md",
+    "obsidian/01-Regles/Competences/Course-à-pied.md",
+    "obsidian/01-Regles/Competences/Convaincre.md",
+    "obsidian/01-Regles/Competences/Bras-de-fer.md",
+    "obsidian/01-Regles/Competences/Retenir-son-souffle.md",
+    "obsidian/01-Regles/Competences/Sauter.md",
+    "obsidian/01-Regles/Competences/Se-cacher.md",
+    "obsidian/01-Regles/Competences/Intimider.md",
+    "obsidian/01-Regles/Competences/Escalade.md",
+    "obsidian/01-Regles/Competences/Désamorcer-un-piège.md",
+    "obsidian/01-Regles/Competences/Détecter-un-piège.md",
+    "tda-mcp-analyzer/write_competences.py",
+    "obsidian/# Aventure/Ennemis/Mangeurs de plaine",
+    "reflextions-ia"
+  ]
 }

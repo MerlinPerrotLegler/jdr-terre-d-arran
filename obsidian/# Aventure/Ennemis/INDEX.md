@@ -1,6 +1,6 @@
 # Dossier Ennemis — Terres d'Arran
 
-Fiches de personnages ennemis pour la campagne. Statistiques tirées du Livret du Joueur (Terres d'Arran, Black Book Éditions).
+Fiches de personnages ennemis pour la campagne. Statistiques tirées du Livret du Joueur / Livre du Meneur (Terres d'Arran, Black Book Éditions), ou créations de campagne calées sur ces profils.
 
 ---
 
@@ -16,8 +16,33 @@ Fiches de personnages ennemis pour la campagne. Statistiques tirées du Livret d
 
 ---
 
+## 🌾 Les Mangeurs de plaine
+
+Dossier : [[Mangeurs de plaine/INDEX|Mangeurs de plaine/]]
+
+Compétences partagées : [[Competences — Mangeurs de plaine]] · Scène : [[09 - Territoire des mangeurs de plaine]]
+
+| Fiche | NC | Rôle | PV | DEF | Difficulté |
+|-------|----|------|----|-----|------------|
+| [[Chef du Souffle — Vurak]] | 6 | Commandement (Conquérant) | 75 | 21 monté | ⭐⭐⭐⭐ |
+| [[Rabatteur — Tesh]] | 4 | Hast / flancs (×2) | 55 | 19 monté | ⭐⭐⭐ |
+| [[Archer du vent — Sayin]] | 4 | Tireur monté (×2–4) | 46 | 20 monté | ⭐⭐⭐ |
+| [[Dompteur de rapace — Orak-Bec]] | 5 | Maître de rapaces | 55 | 20 monté | ⭐⭐⭐⭐ |
+| [[Rapace des vents]] | 2 | Plongée / harcèlement (×2) | 18 | 16 | ⭐⭐ |
+| [[Sanpuroch]] | 3* | Monture carnivore | 28 / 40 α | 13 / 14 α | ⭐⭐⭐ |
+
+\* NC 3 si seul ou affamé ; inclus dans le NC du cavalier tant que le couple tient.
+
+**Chasse type (8 PJ niv. 8) :** 1 Chef + 2 Rabatteurs + 2 Archers + 1 Dompteur + 2 Rapaces ≈ **650 Pm**.
+
+---
+
 ## Notes de design
 
+### Ogres
 Toutes les fiches respectent la **Voie culturelle des Ogres** telle que décrite dans le Livret du Joueur (p. 94). Les capacités des voies de profil sont tirées du Compendium des Voies (Chapitre 5).
 
 La capacité **Le Rugissement des Ancêtres** de Gorzak est une capacité originale créée pour la campagne, cohérente avec les mécaniques du jeu.
+
+### Mangeurs
+Profils de campagne calés sur humanoïdes LdM chap. 4 ([[Conquerant|Conquérant]], Tireur) + bestiaire (cheval, aigle, jargal pour l'esprit). Capacités propres listées dans [[Competences — Mangeurs de plaine]].

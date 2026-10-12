@@ -26,18 +26,18 @@ Système de base pour résoudre les actions incertaines (Chapitre 4 — Le syst�
 ## Exemples de Carac. utilisées
 | Action | Carac. |
 |--------|--------|
-| Acrobatie | DEX |
-| Baratiner / bluffer | CHA |
-| Connaissance | INT |
-| Crocheter | DEX |
-| Chercher un piège | INT |
-| Détecter piège/embuscade | SAG (passif) |
-| Désamorcer un piège | DEX |
-| Escalade | FOR ou DEX |
-| Intimider | FOR ou CHA |
-| Se cacher / silence | DEX |
-| Sauter | DEX |
-| Retenir son souffle | CON |
+| [[Acrobatie]] | DEX |
+| [[Baratiner]] / [[Bluffer]] | CHA |
+| [[Connaissance]] | INT |
+| [[Crocheter]] | DEX |
+| [[Chercher un piège]] | INT |
+| [[Détecter un piège]] / embuscade | SAG (passif) |
+| [[Désamorcer un piège]] | DEX |
+| [[Escalade]] | FOR ou DEX |
+| [[Intimider]] | FOR ou CHA |
+| [[Se cacher]] / silence | DEX |
+| [[Sauter]] | DEX |
+| [[Retenir son souffle]] | CON |
 
 ## Exceptions et cas particuliers
 - Voir [[Réussite critique]], [[Échec critique]], [[Test d'opposition]], [[Série de tests]]
