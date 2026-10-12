@@ -16,3 +16,11 @@ source: "Livret Joueur, p. 50"
 
 ## Exceptions et cas particuliers
 - Talents magiques : 0 PM (voir [[Talent magique]]).
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p109_c028`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p113_c029`)

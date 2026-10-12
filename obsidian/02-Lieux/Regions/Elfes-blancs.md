@@ -14,3 +14,15 @@ Longtemps crus éteints jusqu'à la malédiction des goules et la lutte contre [
 
 ## Factions actives
 - [[Voie culturelle des Elfes blancs]]
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p176_c045`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)

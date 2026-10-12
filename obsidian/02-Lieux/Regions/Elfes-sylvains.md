@@ -14,3 +14,11 @@ Souvent un compagnon animal lié (intelligence et longévité accrues). Après l
 
 ## Factions actives
 - [[Voie culturelle des Sylvains]]
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)

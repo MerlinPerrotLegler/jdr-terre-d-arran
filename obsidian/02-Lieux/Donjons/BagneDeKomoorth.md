@@ -25,3 +25,11 @@ Les bagnards creusent du soir au matin dans des conditions épouvantables. Neuf 
 > *Secret MJ:* L'évasion est possible mais la drogue rend tout fugitif condamné sans antidote.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p034_c010`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p038_c011`)

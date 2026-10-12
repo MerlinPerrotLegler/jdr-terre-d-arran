@@ -25,3 +25,7 @@ Plus grand secret et honte du peuple elfique. Individus à part sombre révélé
 ---
 ## Source supplémentaire
 - Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p077_c021`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)

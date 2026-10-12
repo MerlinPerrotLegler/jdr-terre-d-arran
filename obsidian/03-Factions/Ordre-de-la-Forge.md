@@ -31,3 +31,7 @@ Secrets alchimiques (vie/mort) ; prestige et crainte au sein de la société nai
 
 ## Comment les impliquer en jeu
 Commande d'arme runique ; tournoi du Seigneur des runes ; intrigue alchimique.
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)

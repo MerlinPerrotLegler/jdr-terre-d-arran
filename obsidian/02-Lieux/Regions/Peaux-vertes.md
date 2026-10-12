@@ -22,3 +22,7 @@ Voie de peuple commune ([[Voie du peuple des Peaux vertes]]), mais modificateurs
 
 ## Factions actives
 - Clans / tribus peaux vertes
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)

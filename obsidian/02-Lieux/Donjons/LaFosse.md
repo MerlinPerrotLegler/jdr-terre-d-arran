@@ -21,3 +21,7 @@ Tranchée circulaire d'environ trois mètres de large. En son centre, un tertre 
 - Récupérer une arme au sommet du tertre boueux
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p038_c011`)

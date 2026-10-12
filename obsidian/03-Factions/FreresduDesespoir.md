@@ -28,3 +28,7 @@ Le monastère se trouve dans une zone montagneuse du pays des vents.
 Les frères du désespoir peuvent être des alliés inattendus dans une quête de justice, ou des antagonistes si les PJ défient leur code.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p034_c010`)

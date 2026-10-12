@@ -23,3 +23,7 @@ A promis à [[LahSaa]] d'obtenir le corps de Lanawyn en échange de l'épargne d
 > *Secret MJ:* Il a trahi l'alliance pour sauver sa ville mais Lah'saa l'a tué de toute façon.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

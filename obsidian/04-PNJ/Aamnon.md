@@ -2,25 +2,45 @@
 tags: [#pnj, #elfe-bleu, #roi]
 faction: "[[Elfes bleus]]"
 rôle: "Roi des Elfes bleus"
-localisation: "[[Elsémur]]"
+localisation: "[[Adelessen]]"
 statut: "Vivant"
-source: "Livret Joueur, p. 16"
+source: "Livret Joueur, p. 196-203"
 ---
 
 # PNJ : Aamnon
 
 ## Description physique
-> *Incertain:* Non décrite dans ce passage.
+> *Incertain:* non décrite. Les Elfes à [[Adelessen]] ont les traits tirés par la fatigue et gardent une réserve sombre, à l'écart des acclamations.
 
 ## Personnalité
-> *Incertain:* Non précisée ici.
+> *Incertain:* non précisée au-delà de cette réserve. Il met ses troupes à disposition de la ville après l'arrivée des rescapés de [[Kastennroc]] (prologue possible de la boîte *Elfes*).
 
 ## Motivation
-Dirige les armées des Elfes bleus que [[Aëlyn]] souhaite rejoindre pour défendre les intérêts des Elfes bleus et l'avenir des Terres d'Arran.
+Roi des Elfes bleus. [[Aëlyn]] veut rejoindre ses armées pour défendre les Elfes bleus et l'avenir des Terres d'Arran (p. 16). Il a réuni une alliance inédite avec les [[Yrlanais]] ; elle n'a pas empêché la chute de [[Kastennroc]]. Il mène les rescapés, avec [[Redwin]] et [[GalKahnridge]], jusqu'à [[Adelessen]].
 
 ## Liens
-- Roi de : [[Elfes bleus]] / [[Elsémur]]
-- Armées mentionnées dans le contexte de la guerre contre les [[Goules]] / [[Lah'saa]]
+- Roi des [[Elfes bleus]], lié à [[Elsémur]]
+- Autorité sur l'alliance Elfes bleus / [[Yrlanais]]
+- Mène les rescapés de [[Kastennroc]] avec [[Redwin]] et [[GalKahnridge]]
+- Peut débriefer les PJ après la victoire (fiche d'[[Adelessen]], p. 208)
+- Aspiration d'[[Aëlyn]]
 
 ## Scènes et interactions
-- Objectif d'aspiration pour [[Aëlyn]] (rejoindre le gros des armées royales)
+- Les PJ de la boîte *Elfes* peuvent être des elfes de ses armées, assignés à un bataillon de soutien
+- Les Elfes, contrairement aux Yrlanais, ne se joignent pas aux acclamations du discours d'[[Yrraj]]
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p170_c043`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p176_c045`)
+
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p196_c050`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p166_c042`)

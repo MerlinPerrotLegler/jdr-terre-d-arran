@@ -37,3 +37,15 @@ Petits, musclés, constitution à toute épreuve. Hommes : barbe dense (coiffée
 
 ## Points d'intérêt notables
 - Forteresses-États naines
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p170_c043`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)

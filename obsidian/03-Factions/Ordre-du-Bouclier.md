@@ -27,3 +27,7 @@ Seigneur de guerre (champion) ; Veilleur du roi (charge de contrôle)
 
 ## Comment les impliquer en jeu
 Garnison, phalange, protection royale, conflits inter-ordres.
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)

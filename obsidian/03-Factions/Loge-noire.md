@@ -1,26 +1,27 @@
 ---
-tags: [#faction, #organisation, #nain, #secret]
-type: "Société secrète / secte"
-puissance: 3
-source: "Livret Joueur, p. 80-81"
+tags: [#faction, #organisation]
+type: "Société secrète"
+source: "Livre du Meneur, p. 52-57"
 ---
 
 # Faction : Loge noire
 
 ## Idéologie et objectifs
-Exécuter contrats et basses besognes illégales au nom des intérêts de l'[[Ordre du Talion]].
+Instance secrète du [[Ordre-du-Talion]], zone d'ombre au sein de cette organisation marchande. C'est son bras armé, chargé des basses œuvres.
 
 ## Structure
-Société secrète d'assassins rumurée au sein du Talion. Présentée comme légende fantasque ou éteinte.
-
-## Chef
-> *Incertain:* non précisé.
-
-## Territoires et ressources
-- Liée à l'[[Ordre du Talion]]
+Les recrues font leur rentrée dans la Loge à l'âge de six ans, pour y suivre un parcours initiatique qui durera douze ans. Treize maîtres contrôlent l'organisation d'une main de fer. On y entre à six ans ; l'initiation dure douze ans. Les basses œuvres de cette organisation marchande leur sont confiées.
 
 ## Secrets
-> *Secret MJ:* Le Talion « parvient mystérieusement toujours à ses fins » — laisser planer le doute sur l'existence réelle de la Loge.
+> *Secret MJ:* Le texte la présente comme une instance secrète du Talion, pas comme une simple rumeur.
 
-## Comment les impliquer en jeu
-Hooks d'assassinat politique ; le PJ Talion rang 4 « La Loge noire » gagne un garde loyal (lien thématique, pas forcément affiliation confirmée).
+## Territoires et ressources
+- Ses seigneurs ont été ralliés par la [[Banque-de-pierre]] lorsque celle-ci a rassemblé l'ordre sous une seule bannière, après l'incendie de [[Fort-Draz]].
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)
+
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p052_c015`)

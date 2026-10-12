@@ -20,3 +20,7 @@ Siège dans la cité-État de Trein Er' Madenn Fern.
 Tensions internes entre vieillards réactionnaires et jeunes membres aux idées haineuses selon Urghain.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p038_c011`)

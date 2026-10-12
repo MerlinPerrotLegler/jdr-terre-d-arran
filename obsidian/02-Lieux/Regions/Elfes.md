@@ -34,3 +34,15 @@ Malgré l'immortalité individuelle, les grandes communautés comptent des sages
 ## Points d'intérêt notables
 - Noms féminins types : Adoraa, Amarie, Aril'em, Bi'leth, Dilya, Eelmyra, Faetris, Fin'nea, Ilimys, Ilsewël, Inaëra, Keydi, Li'erin, Mylaelä, Nälaea, Nue'leth, Phivaaris, Reywarin, Saëli'hn, Selussa, Shaë'len, Sihanien, Teriiani, Tisha, Yes'rieth, Yllagwyn, Yn'asel…
 - Noms masculins types : Arel, Ayen, Carfell, Dae'kalyn, Daemys, Eldaeren, Eld'uin, Elluin, Erolwen, Faardan, Faeren, Ianjyr, Iewin, Ilthur, Kerr'yth, Khaa'ris, Lathaïen, Liagwyn, Mlartlar, Nael, Nar'wen, Nyll, Preswë, Qiro, Rilatar, Tanithil, Yelg'wyn, Ylyn, Waera, Wysalei…
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p170_c043`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)

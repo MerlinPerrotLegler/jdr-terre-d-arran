@@ -28,3 +28,7 @@ Double mission : bâtisseurs/savants (pierre) et culte du dieu nain [[Yjdad]]. G
 
 ## Comment les impliquer en jeu
 Invention technologique ; exorcisme ; enquête spirituelle ; [[Invention étrange]] (arbalète à répétition).
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)

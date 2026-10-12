@@ -17,3 +17,7 @@ Fiers, honnêtes, droits. Jugés respectables ou hautains. Dépression s'ils s'�
 
 ## Factions actives
 - [[Voie culturelle des Elfes bleus]]
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)

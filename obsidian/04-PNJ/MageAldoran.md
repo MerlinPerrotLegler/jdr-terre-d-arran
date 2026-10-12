@@ -24,3 +24,7 @@ Inconnu
 
 ## Secrets
 > *Secret MJ:* Il est innocent du meurtre d'Arléon. Son nom a été inscrit en sang sur la scène du crime par un changelin.
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

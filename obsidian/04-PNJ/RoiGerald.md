@@ -30,3 +30,11 @@ Arrogant, suffisant, tordu et retors. Capable de laisser se propager une menace 
 - Connaîtra une fin funeste (détails non précisés)
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p038_c011`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

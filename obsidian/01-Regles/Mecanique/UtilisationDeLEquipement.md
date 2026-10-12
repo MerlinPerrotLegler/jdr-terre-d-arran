@@ -53,3 +53,6 @@ Règles de base pour acheter, porter, dégainer et utiliser armes, armures, bouc
 ## Aide-mémoire MJ
 Le chapitre donne des prix de référence, mais l'accès réel à l'équipement dépend toujours du contexte local et de la décision du MJ.
 
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p159_c041`)

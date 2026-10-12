@@ -23,3 +23,7 @@ Sur demande de [[Fellown]], roi des archipels, partira combattre l'alliance entr
 - Remplacé par : [[Harakson]] dit le Nerveux (clan des Renholt)
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

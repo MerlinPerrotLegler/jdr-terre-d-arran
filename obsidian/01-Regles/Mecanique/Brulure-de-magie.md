@@ -18,3 +18,11 @@ Convertir des PV en PM manquants pour lancer un sort.
 |---------|------------|
 | Standard | 1 PM = 1 PV |
 | Combattants | 1 PM = 2 PV |
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p109_c028`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p113_c029`)

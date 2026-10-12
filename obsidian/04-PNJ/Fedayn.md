@@ -17,3 +17,7 @@ Se lier avec [[Leayn]] pour faire renaître la civilisation des Elfes rouges à 
 - Originaire de : [[PorteDesDols]]
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

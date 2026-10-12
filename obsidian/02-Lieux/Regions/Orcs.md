@@ -33,3 +33,15 @@ Clan/groupe au centre de la vie : stabilité et survie. Loyauté envers clan/fam
 ## Factions actives
 - [[Voie culturelle des Orcs]]
 - Clans orcs
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p170_c043`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p190_c049`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p176_c045`)

@@ -25,3 +25,7 @@ Ville indépendante de tout royaume, administrée par un bourgmestre en lien ave
 > *Secret MJ:* Le roi Gérald tente d'annexer la cité. Malgré ses manœuvres, Castlelek restera indépendante grâce à Tyrom et Shannon. Dans le futur, la cité sera sur le chemin menant au domaine des Elfes rouges.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

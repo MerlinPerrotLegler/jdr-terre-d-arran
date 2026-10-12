@@ -33,3 +33,15 @@ Enfants d'unions Elfes/Humains, les plus nombreux des métis. En quête de recon
 ## Factions actives
 - [[Conseil des Semi-Elfes]]
 - [[Trein Er Madenn Fern]]
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p173_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p178_c046`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p182_c047`)

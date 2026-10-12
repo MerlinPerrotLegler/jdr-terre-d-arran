@@ -19,3 +19,7 @@ Lieu où il faut contourner les règles pour survivre.
 
 ## Scènes possibles
 - Course de dragons ; négociation cosmopolite ; fuite face à un mage
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p052_c015`)

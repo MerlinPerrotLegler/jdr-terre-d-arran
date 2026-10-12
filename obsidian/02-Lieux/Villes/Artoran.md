@@ -15,3 +15,7 @@ Vestiges d'une cité au sein d'un volcan dans une zone volcanique. Lieu hostile 
 > *Secret MJ:* La renaissance des Elfes rouges à Artoran soulèvera de nombreuses objections et inquiétudes dans la région.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p043_c012`)

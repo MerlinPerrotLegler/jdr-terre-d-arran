@@ -4,22 +4,28 @@
     {
       "book_id": "Les Règles - TdA_LivretJoueur_compressed",
       "total_chunks": 57,
-      "processed_chunks": 27,
-      "done": false
+      "processed_chunks": 57,
+      "done": true
+    },
+    {
+      "book_id": "Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed",
+      "total_chunks": 56,
+      "processed_chunks": 56,
+      "done": true
     }
   ],
   "entities": {
     "profils": 52,
-    "competences": 27,
+    "competences": 0,
     "traits": 11,
-    "pnj": 34,
-    "lieux": 66,
-    "bestiaire": 4,
-    "equipement": 41,
+    "pnj": 171,
+    "lieux": 221,
+    "bestiaire": 154,
+    "equipement": 79,
     "sorts": 5,
     "autres": 0
   },
-  "files_written": 193,
+  "files_written": 851,
   "conflicts": [
     "Gardes du Maester: valeur '\\|\\s*PV\\s*\\|\\s*(\\d+)' diffère — ancien=10, nouveau=8"
   ]

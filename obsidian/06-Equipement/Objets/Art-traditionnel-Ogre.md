@@ -60,3 +60,7 @@ Les objets traditionnels peuvent parfois recevoir des enchantements supplémenta
 
 - Archétype PNJ adapté : [[Brute]]
 - Peuple : [[Ogre]]
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p188_c043`)

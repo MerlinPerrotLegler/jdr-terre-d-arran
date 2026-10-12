@@ -41,3 +41,11 @@ Expériences : prélèvements de sang, mélange à des décoctions, réinjection
 ---
 ## Source supplémentaire
 - Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p037_c012`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p193_c044`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p229_c054`)

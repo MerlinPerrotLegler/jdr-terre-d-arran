@@ -23,3 +23,11 @@ Basée en [[Ourann]]. Renommée du nord au sud de l'Ourann.
 Employeurs de PJ, rivaux, ou alliés dans des conflits régionaux d'Ourann.
 
 ---
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p190_c049`)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - tda-02-livre-du-meneur-arran-web-v1` (chunk `Les Règles - tda-02-livre-du-meneur-arran-web-v1_compress_compressed_p038_c011`)

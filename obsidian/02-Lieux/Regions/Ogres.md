@@ -29,3 +29,7 @@ Mixtes (impossible de distinguer sexe au prénom) : Anozur, Arog, Brakik, Brouko
 ## Factions actives
 - [[Voie culturelle des Ogres]]
 - Menace aux forteresses-États naines (nord-est)
+
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p190_c049`)

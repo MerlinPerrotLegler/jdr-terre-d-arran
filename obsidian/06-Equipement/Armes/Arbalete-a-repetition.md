@@ -1,9 +1,9 @@
 ---
 tags: [#arme, #équipement, #nain]
 type: "Distance"
-dégâts: ""
-prix: ""
-source: "Livret Joueur, p. 82"
+dégâts: "2d4"
+prix: "-"
+source: "Livret Joueur, p. 159-167"
 ---
 
 # Arme : Arbalète à répétition
@@ -11,16 +11,26 @@ source: "Livret Joueur, p. 82"
 ## Caractéristiques
 | Propriété | Valeur |
 |-----------|--------|
-| Type | Arme de tir |
-| Origine | Invention de l'[[Ordre du Temple]] (rang 3 [[Voie culturelle de l'ordre du Temple]]) |
+| Dégâts | 2d4 |
+| Modificateur | — |
+| Portée | 60 m |
+| Encombrement | Deux mains |
+| Prix | Non indiqué (—) |
+| Catégorie | Arme de tir |
 
 ## Propriétés spéciales
-- Accordée avec la maîtrise des armes de tir au rang 3 de la voie du Temple
+- Tenue à deux mains.
+- Nécessite une capacité pour être maîtrisée.
+- Accordée avec la maîtrise des armes de tir au rang 3 de la [[Voie culturelle de l'ordre du Temple]]. Invention ou cadeau d'un ingénieur du Temple.
+- Magasin de cinq carreaux sur le dessus. Pas d'action de rechargement entre les tirs tant que le magasin n'est pas vide. Après cinq tirs, recharger demande une action limitée.
+- Règles spéciales (note 3 du tableau).
 
 ## Description
-Arbalète à répétition inventée ou offerte par un collègue ingénieur du Temple.
+Arbalète lourde à magasin, qui enchaîne cinq tirs avant un rechargement complet.
 
 ## Notes MJ
-Stats de dégâts non précisées dans ce passage — voir tables d'armes du Livret Joueur si disponibles ailleurs.
+La table ne donne pas de prix.
 
-> *Incertain:* dégâts, encombrement et prix absents ici.
+---
+## Source supplémentaire
+- Livre: `Les Règles - TdA` (chunk `Les Règles - TdA_LivretJoueur_compressed_p159_c041`)
